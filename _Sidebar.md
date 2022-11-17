@@ -1,4 +1,6 @@
+# Main
 [[Home]]
+# Guides
 # API Documentation
 <details><summary>SoundMaker.WaveFiles</summary><div>
 

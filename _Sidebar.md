@@ -1,6 +1,7 @@
 [[Home]]
 # API Documentation
-* SoundMaker.WaveFiles
+<details><summary>SoundMaker.WaveFiles</summary><div>
+
   * [[BitRateType]]
   * [[ChannelType]]
   * [[FormatChunk]]
@@ -9,7 +10,10 @@
   * [[SamplingFrequencyType]]
   * [[SoundWaveChunk]]
   * [[WaveWriter]]
-* SoundMaker.Sounds
+</div></details>
+
+<details><summary>SoundMaker.Sounds</summary><div>
+
   * [[BitRateType]]
   * [[ChannelType]]
   * [[IWave]]
@@ -21,25 +25,32 @@
   * [[SoundFormat]]
   * [[StereoMixer]]
   * [[StereoWave]]
-  * Score
-     * [[BasicSoundComponentBase]]
-     * [[ISoundComponent]]
-     * [[LengthType]]
-     * [[Note]]
-     * [[Rest]]
-     * [[Scale]]
-     * [[SquareWaveRatio]]
-     * [[Tie]]
-     * [[Tuplet]]
-   * SoundChannels
-     * [[ISoundChannel]]
-     * [[LowBitNoiseSoundChannel]]
-     * [[PanType]]
-     * [[SoundChannelBase]]
-     * [[SquareSoundChannel]]
-     * [[TriangleSoundChannel]]
-  * WaveTypes
-     * [[LowBitNoiseWave]]
-     * [[SquareWave]]
-     * [[TriangleWave]]
-     * [[WaveTypeBase]]
+  <details><summary>SoundMaker.Sounds.Score</summary><div>
+
+  * [[BasicSoundComponentBase]]
+  * [[ISoundComponent]]
+  * [[LengthType]]
+  * [[Note]]
+  * [[Rest]]
+  * [[Scale]]
+  * [[SquareWaveRatio]]
+  * [[Tie]]
+  * [[Tuplet]]
+  </div></details>
+  <details><summary>SoundMaker.Sounds.SoundChannels</summary><div>
+
+  * [[ISoundChannel]]
+  * [[LowBitNoiseSoundChannel]]
+  * [[PanType]]
+  * [[SoundChannelBase]]
+  * [[SquareSoundChannel]]
+  * [[TriangleSoundChannel]]
+  </div></details>
+  <details><summary>SoundMaker.Sounds.WaveTypes</summary><div>
+
+  * [[LowBitNoiseWave]]
+  * [[SquareWave]]
+  * [[TriangleWave]]
+  * [[WaveTypeBase]]
+  </div></details>
+</div></details>

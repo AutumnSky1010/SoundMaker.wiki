@@ -22,8 +22,8 @@ public WaveWriter(FormatChunk format, SoundWaveChunk soundWave)
 **Parameters**  
 |  Type  |  Desctiption  |
 | ---- | ---- |
-|  [[FormatChunk]]  |  1  |
-|  [[SoundWaveChunk]]  |  1  |
+|  [[FormatChunk]]  |  Chunk of format for the .wav file.  |
+|  [[SoundWaveChunk]]  |  Chunk of sound data for the .wav file.  |
 
 ## Methods
 ### Write(string)

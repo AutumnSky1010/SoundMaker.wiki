@@ -36,7 +36,7 @@ public ushort BitRate { get; }
 
 ## Methods
 ### GetBytes()
-Get array of this chunk.
+Get array of this chunk.  
 **Declaration**
 ```csharp
 public byte[] GetBytes()

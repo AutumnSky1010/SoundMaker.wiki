@@ -1,4 +1,4 @@
-# Enum WaveFile.BitRateType
+# Enum BitRateType
 ## Definition
 **Namespace**: SoundMaker.WaveFile  
 **Assembly**: SoundMaker.dll  

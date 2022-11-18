@@ -11,6 +11,9 @@ public
 ### Inheritance
 [Object](https://docs.microsoft.com/dotnet/api/system.object) ->  
 
+### Implements
+* 
+
 ## Properties
 ### name
 **Declaration**

@@ -1,0 +1,38 @@
+# Class WaveWriter
+## Definition
+**Namespace**: SoundMaker.WaveFile  
+**Assembly**: SoundMaker.dll    
+
+Write the data to .wav file.
+
+```cs
+public class WaveWriter
+```
+
+### Inheritance
+[Object](https://docs.microsoft.com/dotnet/api/system.object) -> WaveWriter  
+
+## Constructors
+### WaveWriter(FormatChunk, SoundWaveChunk)
+**Declaration**
+```csharp
+public WaveWriter(FormatChunk format, SoundWaveChunk soundWave)
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  [[FormatChunk]]  |  1  |
+|  [[SoundWaveChunk]]  |  1  |
+
+## Methods
+### Write(string)
+**Declaration**
+```csharp
+public void Write(string path)
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  string  |  The path of .wav file. .wav file will be created, but if not found intermediate directory, will throws DirectoryNotFoundException |

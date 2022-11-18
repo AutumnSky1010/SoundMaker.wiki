@@ -1,7 +1,8 @@
 # Class name
 ## Definition
 **Namespace**: SoundMaker  
-**Assembly**: SoundMaker.dll  
+**Assembly**: SoundMaker.dll    
+
 説明
 
 ```cs
@@ -13,6 +14,18 @@ public
 
 ### Implements
 * 
+
+## Constructors
+### name
+**Declaration**
+```csharp
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  1  |  1  |
+|  1  |  1  |
 
 ## Properties
 ### name

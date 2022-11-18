@@ -14,6 +14,20 @@ public struct FormatChunk : IChunk
 ### Implements
 * [[IChunk]]
 
+## Constructors
+### FormatChunk(SamplingFrequencyType, BitRateType, ChannelType)
+**Declaration**
+```csharp
+public FormatChunk(SamplingFrequencyType samplingFrequency, BitRateType bitRate, ChannelType channel)
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  SamplingFrequencyType  |  Sampling frequency  |
+|  BitRateType  |  Bit rate  |
+|  ChannelType  |  Type of channels count  |
+
 ## Properties
 ### SamplingFrequency
 **Declaration**

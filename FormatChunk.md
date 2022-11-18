@@ -1,6 +1,6 @@
 # Struct FormatChunk
 ## Definition
-**Namespace**: SoundMaker  
+**Namespace**: SoundMaker.WaveFile  
 **Assembly**: SoundMaker.dll  
 Chunk of format for the .wav file.
 

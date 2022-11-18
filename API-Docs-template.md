@@ -20,7 +20,6 @@ public
 |  Type  |  Desctiption  |
 | ---- | ---- |
 |  1  |  1  |
-|  1  |  1  |
 
 ## Methods
 ### name
@@ -37,5 +36,4 @@ public
 **Returns**  
 |  Type  |  Desctiption  |
 | ---- | ---- |
-|  1  |  1  |
 |  1  |  1  |

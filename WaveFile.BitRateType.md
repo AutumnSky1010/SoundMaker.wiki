@@ -2,6 +2,7 @@
 ## Definition
 **Namespace**: SoundMaker.WaveFile  
 **Assembly**: SoundMaker.dll  
+
 Type of bit rates.
 
 ```cs

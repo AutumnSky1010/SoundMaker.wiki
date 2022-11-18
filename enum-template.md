@@ -2,6 +2,7 @@
 ## Definition
 **Namespace**: SoundMaker.  
 **Assembly**: SoundMaker.dll  
+
 Type of 
 
 ```cs

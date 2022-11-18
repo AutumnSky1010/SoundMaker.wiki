@@ -35,4 +35,4 @@ public void Write(string path)
 **Parameters**  
 |  Type  |  Desctiption  |
 | ---- | ---- |
-|  string  |  The path of .wav file. .wav file will be created, but if not found intermediate directory, will throws DirectoryNotFoundException |
+|  string  |  The path of .wav file. .wav file will be created, but if not found intermediate directory, will throws `DirectoryNotFoundException` |

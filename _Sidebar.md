@@ -2,7 +2,7 @@
 [[Home]]
 # Guides
 # API Documentation
-<details><summary>SoundMaker.WaveFiles</summary><div>
+<details><summary>SoundMaker.WaveFile</summary><div>
 
   * [[BitRateType]]
   * [[ChannelType]]

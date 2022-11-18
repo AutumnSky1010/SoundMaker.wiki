@@ -6,10 +6,10 @@
 
   * [[WaveFile.BitRateType]]
   * [[WaveFile.ChannelType]]
+  * [[WaveFile.SamplingFrequencyType]]
   * [[FormatChunk]]
   * [[IChunk]]
   * [[RIFFChunk]]
-  * [[WaveFile.SamplingFrequencyType]]
   * [[SoundWaveChunk]]
   * [[WaveWriter]]
 </div></details>

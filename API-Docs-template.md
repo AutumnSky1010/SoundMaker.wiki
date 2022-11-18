@@ -17,13 +17,25 @@ public
 ```csharp
 ```
 **Property Value**  
-`type`
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  1  |  1  |
+|  1  |  1  |
 
 ## Methods
 ### name
 **Declaration**
 ```csharp
 ```
+
 **Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  1  |  1  |
+|  1  |  1  |
+
 **Returns**  
-`type`
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  1  |  1  |
+|  1  |  1  |

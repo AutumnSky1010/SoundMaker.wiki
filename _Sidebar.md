@@ -4,7 +4,7 @@
 # API Documentation
 <details><summary>SoundMaker.WaveFile</summary><div>
 
-  * [[BitRateType]]
+  * [[WaveFile.BitRateType]]
   * [[ChannelType]]
   * [[FormatChunk]]
   * [[IChunk]]

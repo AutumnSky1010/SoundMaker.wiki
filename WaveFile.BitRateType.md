@@ -3,7 +3,7 @@
 **Namespace**: SoundMaker.WaveFile  
 **Assembly**: SoundMaker.dll  
 
-Type of bit rates.
+The type which is expressed bit rate of the sound.
 
 ```cs
 public enum BitRateType : ushort

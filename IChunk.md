@@ -2,6 +2,7 @@
 ## Definition
 **Namespace**: SoundMaker.WaveFile  
 **Assembly**: SoundMaker.dll  
+
 Interface for riff format chunks.
 
 ```cs

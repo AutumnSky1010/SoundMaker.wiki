@@ -5,24 +5,24 @@
 <details><summary>SoundMaker.WaveFile</summary><div>
 
   * [[WaveFile.BitRateType]]
-  * [[ChannelType]]
+  * [[WaveFile.ChannelType]]
   * [[FormatChunk]]
   * [[IChunk]]
   * [[RIFFChunk]]
-  * [[SamplingFrequencyType]]
+  * [[WaveFile.SamplingFrequencyType]]
   * [[SoundWaveChunk]]
   * [[WaveWriter]]
 </div></details>
 
 <details><summary>SoundMaker.Sounds</summary><div>
 
-  * [[BitRateType]]
-  * [[ChannelType]]
+  * [[Sounds.BitRateType]]
+  * [[Sounds.ChannelType]]
   * [[IWave]]
   * [[MixerBase]]
   * [[MonauralMixer]]
   * [[MonauralWave]]
-  * [[SamplingFrequencyType]]
+  * [[Sounds.SamplingFrequencyType]]
   * [[SoundDirectionType]]
   * [[SoundFormat]]
   * [[StereoMixer]]

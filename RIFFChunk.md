@@ -15,6 +15,18 @@ public struct RIFFChunk : IChunk
 ### Implements
 * [[IChunk]]
 
+## Constructors
+### RIFFChunk(uint)
+**Declaration**
+```csharp
+public RIFFChunk(uint Size)
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  uint  |  The number of 8 byte subtracted from the overall file size.  |
+
 ## Methods
 ### name
 **Declaration**

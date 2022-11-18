@@ -1,4 +1,4 @@
-# Enum SamplingFrequencyType
+# Enum WaveFile.SamplingFrequencyType
 ## Definition
 **Namespace**: SoundMaker.WaveFile  
 **Assembly**: SoundMaker.dll  

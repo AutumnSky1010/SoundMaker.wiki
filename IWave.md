@@ -28,7 +28,7 @@ int Length { get; }
 **Property Value**  
 |  Type  |  Desctiption  |
 | ---- | ---- |
-|  int  |  length of wave at initialization. if stereo wave, return the longer length in the array at initialization.  |
+|  int  |  Length of wave at initialization. If stereo wave, return the longer length in the array at initialization.  |
 
 ## Methods
 ### GetBytes(BitRateType)

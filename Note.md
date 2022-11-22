@@ -41,7 +41,7 @@ public double Hertz { get; } = 0d;
 | ---- | ---- |
 |  double  |  Hertz of the sound.  |
 
-### name
+### Volume
 **Declaration**
 ```csharp
 public int Volume { get; set;}

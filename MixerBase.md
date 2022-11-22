@@ -13,7 +13,7 @@ public abstract class MixerBase
 [Object](https://docs.microsoft.com/dotnet/api/system.object) -> MixerBase  
 
 ## Constructors
-### MixerBase(IReadOnlyList<ISoundChannel>)
+### MixerBase(IReadOnlyList&lt;ISoundChannel>)
 **Declaration**
 ```csharp
 public MixerBase(IReadOnlyList<ISoundChannel> channels)

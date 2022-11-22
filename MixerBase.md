@@ -22,4 +22,4 @@ public MixerBase(IReadOnlyList<ISoundChannel> channels)
 **Parameters**  
 |  Type  |  Desctiption  |
 | ---- | ---- |
-|  IReadOnlyList<ISoundChannel>  |  The channels that is target of mixing.  |
+|  IReadOnlyList&lt;[[ISoundChannel]]>  |  The channels that is target of mixing.  |

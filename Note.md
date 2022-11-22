@@ -13,7 +13,7 @@ public class Note : BasicSoundComponentBase
 [Object](https://docs.microsoft.com/dotnet/api/system.object) -> [[BasicSoundComponentBase]] -> Note  
 
 ### Implements
-* ISoundComponent
+* [[ISoundComponent]]
 
 ## Constructors
 ### Note(Scale, uint, LengthType, bool)

@@ -16,10 +16,10 @@ public class MonauralWave : IWave
 * IWave
 
 ## Constructors
-### MonauralWave(IReadOnlyCollection<ushort>)
+### MonauralWave(IReadOnlyCollection&lt;ushort>)
 **Declaration**
 ```csharp
-public MonauralWave(IReadOnlyCollection<ushort> wave)
+public MonauralWave(IReadOnlyCollection&lt;ushort> wave)
 ```
 
 **Parameters**  

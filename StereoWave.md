@@ -16,7 +16,7 @@ public class StereoWave : IWave
 * IWave
 
 ## Constructors
-### StereoWave(IReadOnlyCollection<ushort>, IReadOnlyCollection<ushort>)
+### StereoWave(IReadOnlyCollection&lt;ushort>, IReadOnlyCollection&lt;ushort>)
 **Declaration**
 ```csharp
 public StereoWave(IReadOnlyCollection<ushort> rightWave, IReadOnlyCollection<ushort> leftWave)
@@ -25,8 +25,8 @@ public StereoWave(IReadOnlyCollection<ushort> rightWave, IReadOnlyCollection<ush
 **Parameters**  
 |  Type  |  Desctiption  |
 | ---- | ---- |
-|  IReadOnlyCollection<ushort>  |  The wave of right.  |
-|  IReadOnlyCollection<ushort>  |  The wave of left. |
+|  IReadOnlyCollection&lt;ushort>  |  The wave of right.  |
+|  IReadOnlyCollection&lt;ushort>  |  The wave of left. |
 
 ## Properties
 ### Volume

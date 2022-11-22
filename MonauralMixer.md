@@ -13,7 +13,7 @@ public class MonauralMixer : MixerBase
 [Object](https://docs.microsoft.com/dotnet/api/system.object) -> [[MixerBase]] -> MonauralMixer  
 
 ## Constructors
-### MonauralMixer(IReadOnlyList<ISoundChannel>)
+### MonauralMixer(IReadOnlyList&lt;ISoundChannel>)
 **Declaration**
 ```csharp
  public MonauralMixer(IReadOnlyList<ISoundChannel> channels)
@@ -22,7 +22,7 @@ public class MonauralMixer : MixerBase
 **Parameters**  
 |  Type  |  Desctiption  |
 | ---- | ---- |
-|  IReadOnlyList<ISoundChannel>  |  The channels that is target of mixing.  |
+|  IReadOnlyList&lt;[[ISoundChannel]]>  |  The channels that is target of mixing.  |
 
 ## Methods
 ### Mix()

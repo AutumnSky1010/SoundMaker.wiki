@@ -13,7 +13,7 @@ public class StereoMixer : MixerBase
 [Object](https://docs.microsoft.com/dotnet/api/system.object) -> [[MixerBase]] -> StereoMixer  
 
 ## Constructors
-### StereoMixer(IReadOnlyList<ISoundChannel>)
+### StereoMixer(IReadOnlyList&lt;ISoundChannel>)
 **Declaration**
 ```csharp
  public StereoMixer(IReadOnlyList<ISoundChannel> channels)
@@ -22,7 +22,7 @@ public class StereoMixer : MixerBase
 **Parameters**  
 |  Type  |  Desctiption  |
 | ---- | ---- |
-|  IReadOnlyList<ISoundChannel>  |  The channels that is target of mixing.  |
+|  IReadOnlyList&lt;[[ISoundChannel]]>  |  The channels that is target of mixing.  |
 
 ## Methods
 ### Mix()

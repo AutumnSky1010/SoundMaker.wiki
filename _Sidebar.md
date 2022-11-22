@@ -35,7 +35,6 @@
   * [[Note]]
   * [[Rest]]
   * [[Scale]]
-  * [[SquareWaveRatio]]
   * [[Tie]]
   * [[Tuplet]]
   </div></details>
@@ -52,6 +51,7 @@
 
   * [[LowBitNoiseWave]]
   * [[SquareWave]]
+  * [[SquareWaveRatio]]
   * [[TriangleWave]]
   * [[WaveTypeBase]]
   </div></details>

@@ -19,13 +19,13 @@ public class MonauralWave : IWave
 ### MonauralWave(IReadOnlyCollection&lt;ushort>)
 **Declaration**
 ```csharp
-public MonauralWave(IReadOnlyCollection&lt;ushort> wave)
+public MonauralWave(IReadOnlyCollection<ushort> wave)
 ```
 
 **Parameters**  
 |  Type  |  Desctiption  |
 | ---- | ---- |
-|  IReadOnlyCollection<ushort>  |  The collection of wave data.  |
+|  IReadOnlyCollection&lt;ushort>  |  The collection of wave data.  |
 
 ## Properties
 ### Volume
@@ -88,8 +88,3 @@ public byte[] GetBytes(BitRateType bitRate)
 |  Type  |  Desctiption  |
 | ---- | ---- |
 |  byte[]  |  The array of bytes of the wave data.  |
-
-
-<!--EndFragment-->
-</body>
-</html>  |  1  |

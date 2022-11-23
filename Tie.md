@@ -6,7 +6,7 @@
 Tie is joined two notes of same scale.  
 
 ```cs
-public abstract class BasicSoundComponentBase : ISoundComponent
+public class Tie : ISoundComponent
 ```
 
 ### Inheritance

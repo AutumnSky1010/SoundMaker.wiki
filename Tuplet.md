@@ -1,0 +1,126 @@
+# Class Tuplet
+## Definition
+**Namespace**: SoundMaker.Sounds.Score  
+**Assembly**: SoundMaker.dll    
+
+The tuplet.  
+
+```cs
+public class Tuplet : ISoundComponent
+```
+
+### Inheritance
+[Object](https://docs.microsoft.com/dotnet/api/system.object) -> Tuplet
+
+### Implements
+* [[ISoundComponent]]
+
+## Constructors
+### Tuplet(IReadOnlyList&lt;ISoundComponent>, LengthType, bool)
+**Declaration**
+```csharp
+public Tuplet(IReadOnlyList<ISoundComponent> tupletComponents, LengthType length, bool isDotted = false)
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  IReadOnlyList&lt;[[ISoundComponent]]>  |  Components to be tuplet.  |
+|  [[LengthType]]  |  Length of the additional note/rest. (ex. "quarter" note)  |
+|  bool  |  Is the additional note/rest dotted.  |
+
+## Properties
+### Length
+**Declaration**
+```csharp
+public LengthType Length { get; }
+```
+**Property Value**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  [[LengthType]]  |  Length (ex. "quarter" note)  |
+
+### IsDotted
+**Declaration**
+```csharp
+public bool IsDotted { get; }
+```
+**Property Value**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  bool  |  Is the tuplet dotted.  |
+
+### Count
+**Declaration**
+```csharp
+public int Count { get; }
+```
+**Property Value**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  int  |  Count of tuplet components.  |
+
+### TupletComponents
+**Declaration**
+```csharp
+public IReadOnlyList<ISoundComponent> TupletComponents { get; }
+```
+**Property Value**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  IReadOnlyList&lt;[[ISoundComponent]]>  |  Components to be tuplet.  |
+
+## Methods
+### GenerateWave(SoundFormat, int, int, WaveTypeBase)
+**Declaration**
+```csharp
+public ushort[] GenerateWave(SoundFormat format, int tempo, int length, WaveTypeBase waveType);
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  [[SoundFormat]]  |  The format of the sound.  |
+|  int  |  Quarter note/rest per minute.  |
+|  int  |  Length of the array.  |
+|  [[WaveTypeBase]]  |  Type of wave.  |
+
+**Returns**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  ushort[]  |  The array of wave data.  |
+
+### GenerateWave(SoundFormat, int, WaveTypeBase)
+**Declaration**
+```csharp
+public ushort[] GenerateWave(SoundFormat format, int tempo, WaveTypeBase waveType);
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  [[SoundFormat]]  |  The format of the sound.  |
+|  int  |  Quarter note/rest per minute.  |
+|  [[WaveTypeBase]]  |  Type of wave.  |
+
+**Returns**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  ushort[]  |  The array of wave data.  |
+
+### GetWaveArrayLength(SoundFormat, int)
+**Declaration**
+```csharp
+public int GetWaveArrayLength(SoundFormat format, int tempo)
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  [[SoundFormat]]  |  The format of the sound.  |
+|  int  |  Quarter note/rest per minute.  |
+
+**Returns**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  int  |  Length of the sound array.  |

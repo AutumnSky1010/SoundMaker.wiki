@@ -29,6 +29,18 @@ public Tie(Note baseNote, LengthType additionalLength, bool additionalIsDotted =
 |  [[LengthType]]  |  Length of the additional note/rest. (ex. "quarter" note)  |
 |  bool  |  Is the additional note/rest dotted.  |
 
+### Tie(Note, IReadOnlyCollection&lt;Note>)
+**Declaration**
+```csharp
+public Tie(Note baseNote, IReadOnlyCollection<Note> additionalNotes)
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  [[Note]]  |  The based note.  |
+|  IReadOnlyCollection&lt;[[Note]]>  |  Additional notes.  |
+
 ## Properties
 ### BaseNote
 **Declaration**
@@ -40,25 +52,25 @@ public Note BaseNote { get; }
 | ---- | ---- |
 |  [[Note]]  |  The based note.  |
 
-### AdditionalLength
+### Count
 **Declaration**
 ```csharp
-public LengthType AdditionalLength { get; }
+public int Count { get; }
 ```
 **Property Value**  
 |  Type  |  Desctiption  |
 | ---- | ---- |
-|  [[LengthType]]  |  Length of additional note. (ex. "quarter" note)  |
+|  int  |  Count of additional notes and the base note.  |
 
-### AdditionalIsDotted
+### AdditionalNotes
 **Declaration**
 ```csharp
-public bool AdditionalIsDotted { get; }
+public IReadOnlyCollection<Note> AdditionalNotes { get; }
 ```
 **Property Value**  
 |  Type  |  Desctiption  |
 | ---- | ---- |
-|  bool  |  Is the additional note/rest dotted.  |
+|  IReadOnlyCollection&lt;[[Note]]>  |  Additional notes.  |
 
 ## Methods
 ### GenerateWave(SoundFormat, int, int, WaveTypeBase)

@@ -1,6 +1,6 @@
 # Class Note
 ## Definition
-**Namespace**: SoundMaker.Sounds.Scores  
+**Namespace**: SoundMaker.Sounds.Score  
 **Assembly**: SoundMaker.dll    
 
 The note.  

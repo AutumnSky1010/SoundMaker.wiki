@@ -1,0 +1,161 @@
+# Abstract class SoundChannelBase
+## Definition
+**Namespace**: SoundMaker.Sounds.SoundChannels  
+**Assembly**: SoundMaker.dll    
+
+Provides a base class for a sound channel to inherit from.
+
+```cs
+public abstract class SoundChannelBase : ISoundChannel
+```
+
+### Inheritance
+[Object](https://docs.microsoft.com/dotnet/api/system.object) -> SoundChannelBase  
+
+### Implements
+* [[ISoundChannel]]
+
+## Constructors
+### SoundChannelBase(int, SoundFormat, PanType, int)
+**Declaration**
+```csharp
+public SoundChannelBase(int tempo, SoundFormat format, PanType panType, int componentsCount)
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  int  |  Quarter note/rest per minute.  |
+|  [[SoundFormat]]  |  Format of the sound.  |
+|  [[PanType]]  |  Direction of hearing.  |
+|  int  |  Count of sound components.  |
+
+### SoundChannelBase(int, SoundFormat, PanType)
+**Declaration**
+```csharp
+public SoundChannelBase(int tempo, SoundFormat format, PanType panType)
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  int  |  Quarter note/rest per minute.  |
+|  [[SoundFormat]]  |  Format of the sound.  |
+|  [[PanType]]  |  Direction of hearing.  |
+
+## Properties
+### Item
+**Declaration**
+```csharp
+ISoundComponent this[int index] { get; }
+```
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  int  |  Index of sound components.  |
+
+**Property Value**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  [[ISoundComponent]]  |  Get sound component at index.  |
+
+**Exceptions**
+|  Exception  |  Desctiption  |
+| ---- | ---- |
+|  [IndexOutOfRangeException](https://learn.microsoft.com/en-us/dotnet/api/system.indexoutofrangeexception?view=net-7.0)  |  index is less than 0 or index is equal to or greater than Count.  |
+
+### ComponentCount
+**Declaration**
+```csharp
+public int ComponentCount { get; }
+```
+**Property Value**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  int  |  Count of sound components.  |
+
+### WaveArrayLength
+**Declaration**
+```csharp
+public int WaveArrayLength { get; }
+```
+**Property Value**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  int  |  Length of wave data.  |
+
+### Tempo
+**Declaration**
+```csharp
+public int Tempo { get; }
+```
+**Property Value**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  int  |  Quarter note/rest per minute.  |
+
+### Format
+**Declaration**
+```csharp
+SoundFormat Format { get; }
+```
+**Property Value**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  [[SoundFormat]]  |  Format of the sound.  |
+
+### PanType
+**Declaration**
+```csharp
+PanType PanType { get; }
+```
+**Property Value**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  [[PanType]]  |  Direction of hearing.  |
+
+## Methods
+### GenerateWave()
+**Declaration**
+```csharp
+public abstract ushort[] GenerateWave();
+```
+
+**Returns**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  ushort[]  |  The array of wave data.  |
+
+### Add(ISoundComponent)
+**Declaration**
+```csharp
+public void Add(ISoundComponent components);
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  [[ISoundComponent]]  |  The sound component to be added to this.  |
+
+### RemoveAt(int)
+**Declaration**
+```csharp
+public void RemoveAt(int index);
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  int  |  The index of the sound component to remove.  |
+
+**Exceptions**
+|  Exception  |  Desctiption  |
+| ---- | ---- |
+|  [ArgumentOutOfRangeException](https://learn.microsoft.com/en-us/dotnet/api/system.argumentoutofrangeexception?view=net-7.0)  |  index is less than 0 or index is equal to or greater than Count.  |
+
+### Clear()
+Remove all sound component from this.  
+**Declaration**
+```csharp
+public void Clear();
+```

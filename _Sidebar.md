@@ -46,6 +46,7 @@
   * [[PseudoTriangleSoundChannel]]
   * [[SoundChannelBase]]
   * [[SquareSoundChannel]]
+  * [[SquareWaveRatio]]
   * [[TriangleSoundChannel]]
   </div></details>
   <details><summary>SoundMaker.Sounds.WaveTypes</summary><div>
@@ -53,7 +54,6 @@
   * [[LowBitNoiseWave]]
   * [[PseudoTriangleWave]]
   * [[SquareWave]]
-  * [[SquareWaveRatio]]
   * [[TriangleWave]]
   * [[WaveTypeBase]]
   </div></details>

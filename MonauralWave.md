@@ -38,9 +38,10 @@ public int Volume { get; private set; }
 | ---- | ---- |
 |  int  |  Volume of mixed wave.(0 ~ 100)  |
 
-### Length
+### [Obsolete]Length
 **Declaration**
 ```csharp
+[Obsolete]
 public int Length
 ```
 **Property Value**  

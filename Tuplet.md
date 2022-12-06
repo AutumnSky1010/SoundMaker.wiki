@@ -30,6 +30,21 @@ public Tuplet(IReadOnlyList<ISoundComponent> tupletComponents, LengthType length
 |  bool  |  Is the additional note/rest dotted.  |
 
 ## Properties
+### Item
+**Declaration**
+```csharp
+public ISoundComponent this[int index] { get; }
+```
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  int  |  Index of sound components.  |
+
+**Property Value**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  [[ISoundComponent]]  |  The component at index.  |
+
 ### Length
 **Declaration**
 ```csharp
@@ -59,16 +74,6 @@ public int Count { get; }
 |  Type  |  Desctiption  |
 | ---- | ---- |
 |  int  |  Count of tuplet components.  |
-
-### TupletComponents
-**Declaration**
-```csharp
-public IReadOnlyList<ISoundComponent> TupletComponents { get; }
-```
-**Property Value**  
-|  Type  |  Desctiption  |
-| ---- | ---- |
-|  IReadOnlyList&lt;[[ISoundComponent]]>  |  Components to be tuplet.  |
 
 ## Methods
 ### GenerateWave(SoundFormat, int, int, WaveTypeBase)

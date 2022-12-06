@@ -13,7 +13,7 @@ public class StereoWave : IWave
 [Object](https://docs.microsoft.com/dotnet/api/system.object) -> StereoWave  
 
 ### Implements
-* IWave
+* [[IWave]]
 
 ## Constructors
 ### StereoWave(IReadOnlyCollection&lt;ushort>, IReadOnlyCollection&lt;ushort>)
@@ -39,9 +39,10 @@ public int Volume { get; private set; }
 | ---- | ---- |
 |  int  |  Volume of mixed wave.(0 ~ 100)  |
 
-### Length
+### [Obsolete]Length
 **Declaration**
 ```csharp
+[Obsolete]
 public int Length
 ```
 **Property Value**  

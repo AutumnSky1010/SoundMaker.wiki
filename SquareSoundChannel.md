@@ -10,7 +10,7 @@ public class SquareSoundChannel : SoundChannelBase
 ```
 
 ### Inheritance
-[Object](https://docs.microsoft.com/dotnet/api/system.object) -> [[SoundChannelBase]]  
+[Object](https://docs.microsoft.com/dotnet/api/system.object) -> [[SoundChannelBase]] -> SquareSoundChannel  
 
 ### Implements
 * ISoundChannel

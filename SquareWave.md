@@ -3,7 +3,7 @@
 **Namespace**: SoundMaker.Sounds.WaveTypes  
 **Assembly**: SoundMaker.dll    
 
-The square wave;
+The square wave.
 
 ```cs
 public class SquareWave : WaveTypeBase

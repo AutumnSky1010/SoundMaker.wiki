@@ -57,7 +57,7 @@ ISoundComponent this[int index] { get; }
 **Property Value**  
 |  Type  |  Desctiption  |
 | ---- | ---- |
-|  [[ISoundComponent]]  |  Get sound component at index.  |
+|  [[ISoundComponent]]  |  The sound component at index.  |
 
 **Exceptions**
 |  Exception  |  Desctiption  |

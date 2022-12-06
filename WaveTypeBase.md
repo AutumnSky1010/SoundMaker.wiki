@@ -6,11 +6,11 @@
 Provides a base class for a basic wave type to inherit from.
 
 ```cs
-public abstract class BasicSoundComponentBase : ISoundComponent
+public abstract class WaveTypeBase
 ```
 
 ### Inheritance
-[Object](https://docs.microsoft.com/dotnet/api/system.object) -> BasicSoundComponentBase  
+[Object](https://docs.microsoft.com/dotnet/api/system.object) -> WaveTypeBase  
 
 ## Methods
 ### GenerateWave(SoundFormat, int, int, int, double)

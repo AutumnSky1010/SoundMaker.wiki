@@ -3,7 +3,7 @@
 **Namespace**: SoundMaker.Sounds.WaveTypes  
 **Assembly**: SoundMaker.dll    
 
-The triangle wave;
+The triangle wave.
 
 ```cs
 public class TriangleWave : WaveTypeBase

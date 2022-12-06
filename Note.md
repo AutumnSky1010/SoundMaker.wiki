@@ -19,7 +19,7 @@ public class Note : BasicSoundComponentBase
 ### Note(Scale, uint, LengthType, bool)
 **Declaration**
 ```csharp
-public Note(Scale scale, uint scaleNumber, LengthType length, bool isDotted = false)
+public Note(Scale scale, uint scaleNumber, LengthType length, bool isDotted = false) : base(length, isDotted)
 ```
 
 **Parameters**  
@@ -27,6 +27,19 @@ public Note(Scale scale, uint scaleNumber, LengthType length, bool isDotted = fa
 | ---- | ---- |
 |  [[Scale]]  |  Scale of the note.  |
 |  uint  |  Sound height number. (C"4" is middle C.)  |
+|  [[LengthType]]  |  Length (ex. "quarter" note)  |
+|  bool  |  Is note/rest dotted.  |
+
+### Note(Scale, uint, LengthType, bool)
+Easiness constructor(use case: construct Tie).Scale is "A4".  
+**Declaration**
+```csharp
+public Note(LengthType length, bool isDotted = false) : base(length, isDotted)
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
 |  [[LengthType]]  |  Length (ex. "quarter" note)  |
 |  bool  |  Is note/rest dotted.  |
 
@@ -40,6 +53,26 @@ public double Hertz { get; } = 0d;
 |  Type  |  Desctiption  |
 | ---- | ---- |
 |  double  |  Hertz of the sound.  |
+
+### Scale
+**Declaration**
+```csharp
+public Scale Scale { get; }
+```
+**Property Value**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  [[Scale]]  |  Scale of the note.  |
+
+### ScaleNumber
+**Declaration**
+```csharp
+public int ScaleNumber { get; }
+```
+**Property Value**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  int  |  Sound height number. (C"4" is middle C.)  |
 
 ### Volume
 **Declaration**

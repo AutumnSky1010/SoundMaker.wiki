@@ -89,3 +89,15 @@ public byte[] GetBytes(BitRateType bitRate)
 |  Type  |  Desctiption  |
 | ---- | ---- |
 |  byte[]  |  The array of bytes of the wave data.  |
+
+### GetWave()
+Get the wave.  
+**Declaration**
+```csharp
+public ushort[] GetWave()
+```
+
+**Returns**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  ushort[]  |  The wave.  |

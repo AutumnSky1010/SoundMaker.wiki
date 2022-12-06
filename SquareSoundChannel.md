@@ -1,0 +1,56 @@
+# Class SquareSoundChannel
+## Definition
+**Namespace**: SoundMaker.Sounds.SoundChannels  
+**Assembly**: SoundMaker.dll    
+
+This generates square wave.
+
+```cs
+public class SquareSoundChannel : SoundChannelBase
+```
+
+### Inheritance
+[Object](https://docs.microsoft.com/dotnet/api/system.object) -> [[SoundChannelBase]]  
+
+### Implements
+* ISoundChannel
+
+## Constructors
+### SquareSoundChannel(int, SoundFormat, PanType, int)
+**Declaration**
+```csharp
+public SquareSoundChannel(int tempo, SoundFormat format, PanType panType, int componentsCount)
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  int  |  Quarter note/rest per minute.  |
+|  [[SoundFormat]]  |  Format of the sound.  |
+|  [[PanType]]  |  Direction of hearing.  |
+|  int  |  Count of sound components.  |
+
+### SquareSoundChannel(int, SoundFormat, PanType)
+**Declaration**
+```csharp
+public SquareSoundChannel(int tempo, SoundFormat format, PanType panType)
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  int  |  Quarter note/rest per minute.  |
+|  [[SoundFormat]]  |  Format of the sound.  |
+|  [[PanType]]  |  Direction of hearing.  |
+
+## Methods
+### GenerateWave()
+**Declaration**
+```csharp
+public override ushort[] GenerateWave()
+```
+
+**Returns**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  ushort[]  |  The array of wave data.  |

@@ -43,6 +43,7 @@
   * [[ISoundChannel]]
   * [[LowBitNoiseSoundChannel]]
   * [[PanType]]
+  * [[PseudoTriangleSoundChannel]]
   * [[SoundChannelBase]]
   * [[SquareSoundChannel]]
   * [[TriangleSoundChannel]]
@@ -50,6 +51,7 @@
   <details><summary>SoundMaker.Sounds.WaveTypes</summary><div>
 
   * [[LowBitNoiseWave]]
+  * [[PseudoTriangleWave]]
   * [[SquareWave]]
   * [[SquareWaveRatio]]
   * [[TriangleWave]]

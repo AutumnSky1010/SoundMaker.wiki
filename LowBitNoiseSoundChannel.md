@@ -1,0 +1,56 @@
+# Class LowBitNoiseSoundChannel
+## Definition
+**Namespace**: SoundMaker.Sounds.SoundChannels  
+**Assembly**: SoundMaker.dll    
+
+This generates low bit noise wave.
+
+```cs
+public class LowBitNoiseSoundChannel : SoundChannelBase
+```
+
+### Inheritance
+[Object](https://docs.microsoft.com/dotnet/api/system.object) -> [[SoundChannelBase]] -> LowBitNoiseSoundChannel  
+
+### Implements
+* ISoundChannel
+
+## Constructors
+### LowBitNoiseSoundChannel(int, SoundFormat, PanType, int)
+**Declaration**
+```csharp
+public LowBitNoiseSoundChannel(int tempo, SoundFormat format, PanType panType, int componentsCount)
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  int  |  Quarter note/rest per minute.  |
+|  [[SoundFormat]]  |  Format of the sound.  |
+|  [[PanType]]  |  Direction of hearing.  |
+|  int  |  Count of sound components.  |
+
+### LowBitNoiseSoundChannel(int, SoundFormat, PanType)
+**Declaration**
+```csharp
+public LowBitNoiseSoundChannel(int tempo, SoundFormat format, PanType panType)
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  int  |  Quarter note/rest per minute.  |
+|  [[SoundFormat]]  |  Format of the sound.  |
+|  [[PanType]]  |  Direction of hearing.  |
+
+## Methods
+### GenerateWave()
+**Declaration**
+```csharp
+public override ushort[] GenerateWave()
+```
+
+**Returns**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  ushort[]  |  The array of wave data.  |

@@ -20,15 +20,16 @@ int Volume { get; }
 | ---- | ---- |
 |  int  |  Volume of mixed wave.(0 ~ 100)  |
 
-### Length
+### [Obsolete]Length
 **Declaration**
 ```csharp
-int Length { get; }
+[Obsolete]
+int Length
 ```
 **Property Value**  
 |  Type  |  Desctiption  |
 | ---- | ---- |
-|  int  |  Length of wave at initialization. If stereo wave, return the longer length in the array at initialization.  |
+|  int  |  if stereo wave, return the longer length in the array at initialization.  |
 
 ## Methods
 ### GetBytes(BitRateType)

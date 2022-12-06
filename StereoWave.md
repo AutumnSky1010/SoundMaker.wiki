@@ -37,16 +37,6 @@ public int Volume { get; private set; }
 **Property Value**  
 |  Type  |  Desctiption  |
 | ---- | ---- |
-|  int  |  Volume of mixed wave.(0 ~ 100)Length of wave at initialization.  |
-
-### Volume
-**Declaration**
-```csharp
-public int Volume { get; private set; }
-```
-**Property Value**  
-|  Type  |  Desctiption  |
-| ---- | ---- |
 |  int  |  Volume of mixed wave.(0 ~ 100)  |
 
 ### Length

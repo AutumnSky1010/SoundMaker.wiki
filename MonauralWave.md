@@ -101,3 +101,20 @@ public ushort[] GetWave()
 |  Type  |  Desctiption  |
 | ---- | ---- |
 |  ushort[]  |  The wave.  |
+
+### GetLengthOfBytes(BitRateType)
+Get length of bytes of wave data.   
+**Declaration**
+```csharp
+int GetLengthOfBytes(BitRateType bitRate);
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  [[Sounds.BitRateType]]  |    |
+
+**Returns**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  int  |  Length of bytes of wave data.  |

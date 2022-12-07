@@ -19,7 +19,7 @@ public class TriangleSoundChannel : SoundChannelBase
 ### PseudoTriangleSoundChannel(int, SoundFormat, PanType, int)
 **Declaration**
 ```csharp
-public PseudoTriangleSoundChannel(int tempo, SoundFormat format, PanType panType, int componentsCount)
+public PseudoTriangleSoundChannel(int tempo, SoundFormat format, PanType panType, int capacity)
 ```
 
 **Parameters**  
@@ -28,7 +28,7 @@ public PseudoTriangleSoundChannel(int tempo, SoundFormat format, PanType panType
 |  int  |  Quarter note/rest per minute.  |
 |  [[SoundFormat]]  |  Format of the sound.  |
 |  [[PanType]]  |  Direction of hearing.  |
-|  int  |  Count of sound components.  |
+|  int  |  The total number of sound components the internal data structure can hold without resizing.  |
 
 ### PseudoTriangleSoundChannel(int, SoundFormat, PanType)
 **Declaration**

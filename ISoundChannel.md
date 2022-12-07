@@ -25,6 +25,16 @@ ISoundComponent this[int index] { get; }
 | ---- | ---- |
 |  [[ISoundComponent]]  |  Get sound component at index.  |
 
+### Capacity
+**Declaration**
+```csharp
+public int Capacity { get; }
+```
+**Property Value**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  int  |  The total number of sound components the internal data structure can hold without resizing.  |
+
 ### ComponentCount
 **Declaration**
 ```csharp

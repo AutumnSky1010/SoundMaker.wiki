@@ -10,9 +10,10 @@ public interface IWave
 ```
 
 ## Properties
-### Volume
+### [Obsolete]Volume
 **Declaration**
 ```csharp
+[Obsolete]
 int Volume { get; }
 ```
 **Property Value**  
@@ -48,3 +49,20 @@ byte[] GetBytes(BitRateType bitRate);
 |  Type  |  Desctiption  |
 | ---- | ---- |
 |  byte[]  |  The array of bytes of the wave data.  |
+
+### GetLengthOfBytes(BitRateType)
+Get length of bytes of wave data.   
+**Declaration**
+```csharp
+int GetLengthOfBytes(BitRateType bitRate);
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  [[Sounds.BitRateType]]  |    |
+
+**Returns**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  int  |  Length of bytes of wave data.  |

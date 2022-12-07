@@ -19,7 +19,7 @@ public abstract class SoundChannelBase : ISoundChannel
 ### SoundChannelBase(int, SoundFormat, PanType, int)
 **Declaration**
 ```csharp
-public SoundChannelBase(int tempo, SoundFormat format, PanType panType, int componentsCount)
+public SoundChannelBase(int tempo, SoundFormat format, PanType panType, int capacity)
 ```
 
 **Parameters**  

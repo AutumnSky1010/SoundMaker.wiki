@@ -19,7 +19,7 @@ public class SquareSoundChannel : SoundChannelBase
 ### SquareSoundChannel(int, SoundFormat, PanType, int)
 **Declaration**
 ```csharp
-public SquareSoundChannel(int tempo, SoundFormat format, PanType panType, int componentsCount)
+public SquareSoundChannel(int tempo, SoundFormat format, PanType panType, int capacity)
 ```
 
 **Parameters**  
@@ -28,7 +28,7 @@ public SquareSoundChannel(int tempo, SoundFormat format, PanType panType, int co
 |  int  |  Quarter note/rest per minute.  |
 |  [[SoundFormat]]  |  Format of the sound.  |
 |  [[PanType]]  |  Direction of hearing.  |
-|  int  |  Count of sound components.  |
+|  int  |  The total number of sound components the internal data structure can hold without resizing.  |
 
 ### SquareSoundChannel(int, SoundFormat, PanType)
 **Declaration**

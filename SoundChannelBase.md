@@ -28,7 +28,7 @@ public SoundChannelBase(int tempo, SoundFormat format, PanType panType, int comp
 |  int  |  Quarter note/rest per minute.  |
 |  [[SoundFormat]]  |  Format of the sound.  |
 |  [[PanType]]  |  Direction of hearing.  |
-|  int  |  Count of sound components.  |
+|  int  |  The total number of sound components the internal data structure can hold without resizing.  |
 
 ### SoundChannelBase(int, SoundFormat, PanType)
 **Declaration**
@@ -63,6 +63,16 @@ ISoundComponent this[int index] { get; }
 |  Exception  |  Desctiption  |
 | ---- | ---- |
 |  [IndexOutOfRangeException](https://learn.microsoft.com/en-us/dotnet/api/system.indexoutofrangeexception?view=net-7.0)  |  index is less than 0 or index is equal to or greater than Count.  |
+
+### Capacity
+**Declaration**
+```csharp
+public int Capacity { get; }
+```
+**Property Value**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  int  |  The total number of sound components the internal data structure can hold without resizing.  |
 
 ### ComponentCount
 **Declaration**
@@ -154,7 +164,7 @@ public void RemoveAt(int index);
 |  [ArgumentOutOfRangeException](https://learn.microsoft.com/en-us/dotnet/api/system.argumentoutofrangeexception?view=net-7.0)  |  index is less than 0 or index is equal to or greater than Count.  |
 
 ### Clear()
-Remove all sound component from this.  
+Removes all sound component from this.  
 **Declaration**
 ```csharp
 public void Clear();

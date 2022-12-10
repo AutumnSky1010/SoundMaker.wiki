@@ -30,6 +30,12 @@ public SoundChannelBase(int tempo, SoundFormat format, PanType panType, int capa
 |  [[PanType]]  |  Direction of hearing.  |
 |  int  |  The total number of sound components the internal data structure can hold without resizing.  |
 
+**Exceptions**
+|  Exception  |  Desctiption  |
+| ---- | ---- |
+|  [ArgumentOutOfRangeException](https://learn.microsoft.com/en-us/dotnet/api/system.argumentoutofrangeexception?view=net-7.0)  |  Tempo must be non-negative and greater than 0.  |
+|  [ArgumentOutOfRangeException](https://learn.microsoft.com/en-us/dotnet/api/system.argumentoutofrangeexception?view=net-7.0)  |  Index must be non-negative and greater than 0.  |
+
 ### SoundChannelBase(int, SoundFormat, PanType)
 **Declaration**
 ```csharp
@@ -42,6 +48,11 @@ public SoundChannelBase(int tempo, SoundFormat format, PanType panType)
 |  int  |  Quarter note/rest per minute.  |
 |  [[SoundFormat]]  |  Format of the sound.  |
 |  [[PanType]]  |  Direction of hearing.  |
+
+**Exceptions**
+|  Exception  |  Desctiption  |
+| ---- | ---- |
+|  [ArgumentOutOfRangeException](https://learn.microsoft.com/en-us/dotnet/api/system.argumentoutofrangeexception?view=net-7.0)  |  Tempo must be non-negative and greater than 0.  |
 
 ## Properties
 ### Item

@@ -30,6 +30,11 @@ public Note(Scale scale, uint scaleNumber, LengthType length, bool isDotted = fa
 |  [[LengthType]]  |  Length (ex. "quarter" note)  |
 |  bool  |  Is note/rest dotted.  |
 
+**Exceptions**
+|  Exception  |  Desctiption  |
+| ---- | ---- |
+|  [ArgumentException](https://learn.microsoft.com/en-us/dotnet/api/system.argumentexception?view=net-7.0)  |  Scale and scale number must be only the range of sound that the piano can produce.  |
+
 ### Note(Scale, uint, LengthType, bool)
 Easiness constructor(use case: construct Tie).Scale is "A4".  
 **Declaration**
@@ -104,6 +109,12 @@ public abstract ushort[] GenerateWave(SoundFormat format, int tempo, int length,
 | ---- | ---- |
 |  ushort[]  |  The array of wave data.  |
 
+**Exceptions**
+|  Exception  |  Desctiption  |
+| ---- | ---- |
+|  [ArgumentOutOfRangeException](https://learn.microsoft.com/en-us/dotnet/api/system.argumentoutofrangeexception?view=net-7.0)  |  Tempo must be non-negative and greater than 0.  |
+|  [ArgumentOutOfRangeException](https://learn.microsoft.com/en-us/dotnet/api/system.argumentoutofrangeexception?view=net-7.0)  |  Length must be non-negative.  |
+
 ### GenerateWave(SoundFormat, int, WaveTypeBase)
 **Declaration**
 ```csharp
@@ -121,3 +132,8 @@ public abstract ushort[] GenerateWave(SoundFormat format, int tempo, WaveTypeBas
 |  Type  |  Desctiption  |
 | ---- | ---- |
 |  ushort[]  |  The array of wave data.  |
+
+**Exceptions**
+|  Exception  |  Desctiption  |
+| ---- | ---- |
+|  [ArgumentOutOfRangeException](https://learn.microsoft.com/en-us/dotnet/api/system.argumentoutofrangeexception?view=net-7.0)  |  Tempo must be non-negative and greater than 0.  |

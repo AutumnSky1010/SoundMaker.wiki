@@ -95,6 +95,12 @@ public ushort[] GenerateWave(SoundFormat format, int tempo, int length, WaveType
 | ---- | ---- |
 |  ushort[]  |  The array of wave data.  |
 
+**Exceptions**
+|  Exception  |  Desctiption  |
+| ---- | ---- |
+|  [ArgumentOutOfRangeException](https://learn.microsoft.com/en-us/dotnet/api/system.argumentoutofrangeexception?view=net-7.0)  |  Tempo must be non-negative and greater than 0.  |
+|  [ArgumentOutOfRangeException](https://learn.microsoft.com/en-us/dotnet/api/system.argumentoutofrangeexception?view=net-7.0)  |  Length must be non-negative.  |
+
 ### GenerateWave(SoundFormat, int, WaveTypeBase)
 **Declaration**
 ```csharp
@@ -113,6 +119,11 @@ public ushort[] GenerateWave(SoundFormat format, int tempo, WaveTypeBase waveTyp
 | ---- | ---- |
 |  ushort[]  |  The array of wave data.  |
 
+**Exceptions**
+|  Exception  |  Desctiption  |
+| ---- | ---- |
+|  [ArgumentOutOfRangeException](https://learn.microsoft.com/en-us/dotnet/api/system.argumentoutofrangeexception?view=net-7.0)  |  Tempo must be non-negative and greater than 0.  |
+
 ### GetWaveArrayLength(SoundFormat, int)
 **Declaration**
 ```csharp
@@ -129,3 +140,8 @@ public int GetWaveArrayLength(SoundFormat format, int tempo)
 |  Type  |  Desctiption  |
 | ---- | ---- |
 |  int  |  Length of the sound array.  |
+
+**Exceptions**
+|  Exception  |  Desctiption  |
+| ---- | ---- |
+|  [ArgumentOutOfRangeException](https://learn.microsoft.com/en-us/dotnet/api/system.argumentoutofrangeexception?view=net-7.0)  |  Tempo must be non-negative and greater than 0.  |

@@ -1,6 +1,11 @@
 # Main
 [[Home]]
 # Guides
+* [[Usage]]
+* [[Kind of waves]]
+* [[kind of sound components.]]
+* [[How to export the wave]]
+* [[Use cases]]
 # API Documentation
 <details><summary>SoundMaker.WaveFile</summary><div>
 

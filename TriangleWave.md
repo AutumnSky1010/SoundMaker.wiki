@@ -14,6 +14,9 @@ public class TriangleWave : WaveTypeBase
 
 ## Methods
 ### GenerateWave(SoundFormat, int, int, int, double)
+**Attention**  
+`int tempo` will be deleted because unnecessary argument.  
+
 **Declaration**
 ```csharp
 public abstract ushort[] GenerateWave(SoundFormat format, int tempo, int length, int volume, double hertz);

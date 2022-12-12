@@ -13,10 +13,10 @@ public abstract class WaveTypeBase
 [Object](https://docs.microsoft.com/dotnet/api/system.object) -> WaveTypeBase  
 
 ## Methods
+### GenerateWave(SoundFormat, int, int, int, double)
 **Attention**  
 `int tempo` will be deleted because unnecessary argument.  
 
-### GenerateWave(SoundFormat, int, int, int, double)
 **Declaration**
 ```csharp
 public abstract ushort[] GenerateWave(SoundFormat format, int tempo, int length, int volume, double hertz);

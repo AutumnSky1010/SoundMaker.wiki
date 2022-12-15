@@ -13,13 +13,39 @@ public class TriangleWave : WaveTypeBase
 [Object](https://docs.microsoft.com/dotnet/api/system.object) -> [[WaveTypeBase]] -> TriangleWave  
 
 ## Methods
-### GenerateWave(SoundFormat, int, int, int, double)
-**Attention**  
-`int tempo` will be deleted because unnecessary argument.  
-
+### GenerateWave(SoundFormat, int, int, double)
 **Declaration**
 ```csharp
-public abstract ushort[] GenerateWave(SoundFormat format, int tempo, int length, int volume, double hertz);
+public ushort[] GenerateWave(SoundFormat format, int length, int volume, double hertz)
+```
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  [[SoundFormat]]  |  The format of the sound.  |
+|  int  |  Length of the array.  |
+|  int  |  Volume.(0 ~ 100)  |
+|  double  |  Hertz of the sound.  |
+
+**Returns**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  ushort[]  |  The array of wave data.  |
+
+**Exceptions**
+|  Exception  |  Desctiption  |
+| ---- | ---- |
+|  [ArgumentOutOfRangeException](https://learn.microsoft.com/en-us/dotnet/api/system.argumentoutofrangeexception?view=net-7.0)  |  Length must be non-negative.  |
+|  [ArgumentOutOfRangeException](https://learn.microsoft.com/en-us/dotnet/api/system.argumentoutofrangeexception?view=net-7.0)  |  Volume must be below than 100 and more than 0.  |
+|  [ArgumentOutOfRangeException](https://learn.microsoft.com/en-us/dotnet/api/system.argumentoutofrangeexception?view=net-7.0)  |  Hertz must be non-negative and greater than 0.  |
+
+### [Obsolete]GenerateWave(SoundFormat, int, int, int, double)
+**Attention**  
+`GenerateWave(SoundFormat, int, int, int, double)' will be deleted because `int tempo` is unnecessary argument.  
+**Declaration**
+```csharp
+[Obsolete]
+public ushort[] GenerateWave(SoundFormat format, int tempo, int length, int volume, double hertz)
 ```
 
 **Parameters**  

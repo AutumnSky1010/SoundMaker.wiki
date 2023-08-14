@@ -36,3 +36,17 @@ public void Write(string path)
 |  Type  |  Desctiption  |
 | ---- | ---- |
 |  string  |  The path of .wav file. .wav file will be created, but if not found intermediate directory, will throws `DirectoryNotFoundException` |
+
+### Write(Stream)
+**Declaration**
+```csharp
+public void Write(Stream stream)
+```
+
+**version**  
+2.1.0 ~
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  Stream  |  The stream. |

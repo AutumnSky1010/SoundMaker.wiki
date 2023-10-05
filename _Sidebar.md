@@ -63,3 +63,7 @@
   * [[WaveTypeBase]]
   </div></details>
 </div></details>
+
+# For contributers
+* [[Cording guideline]]
+* [[Git]]

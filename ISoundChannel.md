@@ -6,8 +6,11 @@
 Interface for sound channel.
 
 ```cs
-public interface ISoundChannel
+public interface ISoundChannel : IEnumerable<ISoundComponent>
 ```
+
+### Implements
+* Ver 2.2.0 ~ [IEnumerable\<ISoundComponent\>](https://learn.microsoft.com/ja-jp/dotnet/api/system.collections.generic.ienumerable-1)
 
 ## Properties
 ### Item

@@ -27,7 +27,7 @@ public IReadOnlyList<Error> Errors { get; }
 | ---- | ---- |
 |  IReadOnlyList<[[Error]]>  |  Errors when reading SMSC.  |
 
-### name
+### IsSuccess
 **Declaration**
 ```csharp
 public bool IsSuccess => Errors.Count is 0;

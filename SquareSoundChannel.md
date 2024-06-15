@@ -14,6 +14,7 @@ public class SquareSoundChannel : SoundChannelBase
 
 ### Implements
 * [[ISoundChannel]]
+* [IEnumerable\<ISoundComponent\>](https://learn.microsoft.com/ja-jp/dotnet/api/system.collections.generic.ienumerable-1)
 
 ## Constructors
 ### SquareSoundChannel(int, SoundFormat, PanType, int)

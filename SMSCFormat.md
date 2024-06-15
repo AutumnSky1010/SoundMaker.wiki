@@ -5,6 +5,7 @@
 
 The SMSC (SoundMaker SCore) Format.  
 Note that SMSC is intended for user-friendly notation of musical notation and is not designed to retain all information.  
+[What is the SMSC format?](https://github.com/AutumnSky1010/SoundMaker/wiki/What-is-the-SMSC-format%3F)  
 
 ```cs
 public static class SMSCFormat 

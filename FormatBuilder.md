@@ -1,4 +1,4 @@
-# FormatBuilder
+# Class FormatBuilder
 ## Definition
 **Namespace**: SoundMaker  
 **Assembly**: SoundMaker.dll    
@@ -8,6 +8,9 @@ Represents a class used to build SoundFormat and FormatChunk.
 ```cs
 public class FormatBuilder
 ```
+
+### Version
+2.2.0 ~
 
 ### Examples
 ```cs

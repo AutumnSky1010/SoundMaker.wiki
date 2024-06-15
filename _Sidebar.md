@@ -3,6 +3,7 @@
 # Guides
 * [[Usage]]
 * [[Kind of waves]]
+* [[What is the SMSC format?]]
 * [[kind of sound components.]]
 * [[How to export the wave]]
 * [[Use cases]]

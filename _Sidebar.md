@@ -7,6 +7,14 @@
 * [[How to export the wave]]
 * [[Use cases]]
 # API Documentation
+<details><summary>SoundMaker.ScoreData.SMSC</summary><div>
+
+  * [[Error]]
+  * [[SMSCFormat]]
+  * [[SMSCReadErrorType]]
+  * [[SMSCReadResult]]
+</div></details>
+
 <details><summary>SoundMaker.WaveFile</summary><div>
 
   * [[WaveFile.BitRateType]]

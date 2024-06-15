@@ -2,7 +2,7 @@
 
 ## 言語(Language)
 1) [日本語](https://github.com/AutumnSky1010/SoundMaker/wiki/What-is-the-SMSC-format#概要)
-2) [English](https://github.com/AutumnSky1010/SoundMaker/wiki/What-is-the-SMSC-format#Overview)
+2) [English](https://github.com/AutumnSky1010/SoundMaker/wiki/What-is-the-SMSC-format#overview)
 
 ## 概要
 簡単にSoundMaker用の楽譜を記述するためのフォーマットです。詳細な情報は設定できませんが、簡単に記述できます。  

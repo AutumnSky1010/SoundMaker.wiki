@@ -14,7 +14,7 @@ public static class SMSCFormat
 2.3.0 ~
 
 ### Inheritance
-[Object](https://docs.microsoft.com/dotnet/api/system.object) ->  
+[Object](https://docs.microsoft.com/dotnet/api/system.object) -> SMSCFormat  
 
 ## Methods
 ### Read(string)

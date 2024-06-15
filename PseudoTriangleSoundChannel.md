@@ -14,6 +14,7 @@ public class TriangleSoundChannel : SoundChannelBase
 
 ### Implements
 * [[ISoundChannel]]
+* Ver 2.2.0 ~ [IEnumerable\<ISoundComponent\>](https://learn.microsoft.com/ja-jp/dotnet/api/system.collections.generic.ienumerable-1)
 
 ## Constructors
 ### PseudoTriangleSoundChannel(int, SoundFormat, PanType, int)

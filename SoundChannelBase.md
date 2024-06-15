@@ -14,6 +14,7 @@ public abstract class SoundChannelBase : ISoundChannel
 
 ### Implements
 * [[ISoundChannel]]
+* [IEnumerable\<ISoundComponent\>](https://learn.microsoft.com/ja-jp/dotnet/api/system.collections.generic.ienumerable-1)
 
 ## Constructors
 ### SoundChannelBase(int, SoundFormat, PanType, int)

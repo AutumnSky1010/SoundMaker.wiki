@@ -181,3 +181,17 @@ Removes all sound component from this.
 ```csharp
 public void Clear();
 ```
+
+### Import(IEnumerable<ISoundComponent>)
+**Declaration**
+```csharp
+public void Import(IEnumerable<ISoundComponent> components)
+```
+
+**Version**
+2.3.0 ~
+
+**Parameters**  
+|  Type  |  Desctiption  |
+| ---- | ---- |
+|  IEnumerable<[[ISoundComponent]]>|  Sound components.  |

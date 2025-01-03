@@ -1,4 +1,4 @@
-Welcome to the SoundMaker wiki!
+Welcome to the SoundMaker wiki!(version less than 3)
 
 You can find the support of SoundMaker in side bar.
 
